@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yididiya Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Jost&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --cream: #fdfbf7;
+  --black: #1a1a1a;
+  --soft-pink: #f4dada;
+  --deep-rose: #d4a3a3;
+  --white: #ffffff;
+  --glass: rgba(255,255,255,0.8);
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Jost', sans-serif;
+}
+
+body {
+  background: var(--cream);
+  color: var(--black);
+}
+
+h1,h2,h3 {
+  font-family:'Playfair Display', serif;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top:0;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:20px 8%;
+  background: var(--glass);
+}
+
+.nav-links {
+  display:flex;
+  gap:30px;
+  list-style:none;
+}
+
+.nav-links a {
+  text-decoration:none;
+  color:black;
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  display:flex;
+  align-items:center;
+  padding:0 10%;
+  gap:5%;
+}
+
+.hero-content {
+  flex:1;
+}
+
+.hero-image-area {
+  flex:1;
+  display:flex;
+  justify-content:center;
+}
+
+.main-photo {
+  width:400px;
+  height:550px;
+  background:url('https://i.ibb.co/5XpsK1QN/yy.png') no-repeat center/cover;
+  border-radius:200px 200px 0 0;
+  box-shadow:20px 20px 0px var(--soft-pink);
+}
+
+/* SERVICES */
+.services {
+  padding:8rem 10%;
+  background: var(--white);
+}
+
+.section-title {
+  text-align:center;
+  margin-bottom:4rem;
+}
+
+.service-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap:4rem;
+}
+
+.service-item {
+  text-align:center;
+}
+
+.service-item .line {
+  width:40px;
+  height:2px;
+  background: var(--deep-rose);
+  margin:10px auto;
+}
+
+/* WORK */
+.work {
+  padding:8rem 10%;
+}
+
+.work-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  gap:2rem;
+}
+
+.work-item {
+  height:400px;
+  position:relative;
+  border-radius:5px;
+  overflow:hidden;
+}
+
+.work-overlay {
+  position:absolute;
+  width:100%;
+  height:100%;
+  background:rgba(0,0,0,0.8);
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  color:white;
+  opacity:0;
+  transition:0.5s;
+}
+
+.work-item:hover .work-overlay {
+  opacity:1;
+}
+
+/* FOOTER */
+footer {
+  padding:4rem;
+  background:black;
+  color:white;
+  text-align:center;
+}
+
+.socials a {
+  margin:10px;
+  text-decoration:none;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">YIDU</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="about">
+  <div class="hero-content">
+    <p style="color:var(--deep-rose);font-style:italic;"><h3>Computer Engineer & Developer</h3></p>
+    
+    <h1>Yididiya Eshetu</span></h1>
+    
+    <p>
+  I am a passionate Computer Engineer with a strong interest in technology, 
+  innovation, and problem-solving. I thrive on exploring new ideas, building practical 
+  solutions, and turning creative concepts into real-world applications. Beyond engineering, 
+  I have a business-minded approach, always looking for ways to convert my skills and innovations
+   into value and opportunities. I am driven, goal-oriented, and eager
+   to make a meaningful impact by combining technical expertise with entrepreneurial vision.
+    </p>
+  </div>
+
+  <div class="hero-image-area">
+    <div class="main-photo"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="section-title">
+    <h2>What I Do</h2>
+  </div>
+
+  <div class="service-grid">
+    <div class="service-item">
+      <div class="line"></div>
+      <h3>Web Development</h3>
+      <p>I build modern websites using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="service-item">
+      <div class="line"></div>
+      <h3>Innovation</h3>
+      <p>I turn ideas into real-world solutions.</p>
+    </div>
+
+    <div class="service-item">
+      <div class="line"></div>
+      <h3>Programming</h3>
+      <p>Focused on efficient and smart systems.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="work" id="work">
+  <div class="section-title">
+    <h2>My Work</h2>
+  </div>
+
+  <div class="work-grid">
+
+    <div class="work-item" style="background:url('https://images.unsplash.com/photo-1551288049-bebda4e38f71') center/cover;">
+      <div class="work-overlay">
+        <h3>Budget Decision System</h3>
+        <p>Web App</p>
+      </div>
+    </div>
+
+    <div class="work-item" style="background:url('https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0') center/cover;">
+      <div class="work-overlay">
+        <h3>Human & Robot Detector</h3>
+        <p>AI Project</p>
+      </div>
+    </div>
+
+    <div class="work-item" style="background:url('https://images.unsplash.com/photo-1518770660439-4636190af475') center/cover;">
+      <div class="work-overlay">
+        <h3>Portfolio Website</h3>
+        <p>Frontend</p>
+      </div>
+    </div>
+
+    <div class="work-item" style="background:url('https://images.unsplash.com/photo-1537432376769-00a3d8b4d35c') center/cover;">
+      <div class="work-overlay">
+        <h3>Tech Innovation</h3>
+        <p></p>
+        <p>Project</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <h2>Let's talk</h2>
+  <p>yididyeshetu@gmail.com</p>
+
+  <div class="socials">
+    <a href="https://www.instagram.com/yididu_7" target="_blank">Instagram</a>
+    <a href="https://github.com/yididiyaeshetu" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/yididiya-eshetu-b57096343" target="_blank">LinkedIn</a>
+  </div>
+
+  <p>© 2026 Yididiya Eshetu</p>
+</footer>
+
+</body>
+</html>
